@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Y Markdown：本地优先的 Markdown 阅读与知识连接工具。">
+  <meta name="theme-color" content="#121222">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Y Markdown｜徐顺舟">
+  <meta property="og:description" content="让 Markdown 回到文件本身，让散落的文档重新彼此连接。">
+  <title>Y Markdown｜徐顺舟</title>
+  <link rel="stylesheet" href="project.css?v=1.0.0">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../index.html" aria-label="返回方舟首页"><span class="brand-mark">FZ</span><span>徐顺舟 / FANGZHOU</span></a>
+    <nav aria-label="项目页导航">
+      <a href="#experience">使用方式</a>
+      <a href="#architecture">技术实现</a>
+      <a class="header-download" href="#download">下载 Y ↓</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">DESKTOP PRODUCT · WINDOWS · v0.1.0</p>
+        <h1>让 Markdown，<br><em>回到文件本身。</em></h1>
+        <p class="lead">Y 是一款本地优先的 Markdown 阅读与知识连接工具。直接打开电脑里的文件夹，不要求注册账号，也不把文档上传到云端。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="../../downloads/Y-Markdown-v0.1.0-windows-x64.exe" download>下载 Windows 便携版 <span>↓</span></a>
+          <a class="button button-secondary" href="#experience">看看它怎么工作 <span>↘</span></a>
+        </div>
+        <p class="hero-note">Windows x64 · 12.6 MB · 当前版本未签名，系统可能显示安全提醒</p>
+      </div>
+
+      <div class="hero-product" aria-label="Y Markdown 真实应用界面">
+        <img class="app-icon" src="assets/y-app-icon.png" width="1280" height="1280" alt="Y Markdown 应用图标">
+        <figure class="window-frame">
+          <div class="window-bar"><i></i><i></i><i></i><span>Y / 本地工作区</span></div>
+          <img src="assets/y-app.png" width="1200" height="760" alt="Y Markdown 0.1.0 的真实空白工作台界面">
+        </figure>
+      </div>
+    </section>
+
+    <section class="signal-strip" aria-label="Y 的核心特点">
+      <div><span>01</span><strong>直接读取本地文件</strong></div>
+      <div><span>02</span><strong>知识关系可视化</strong></div>
+      <div><span>03</span><strong>Rust 桌面端内核</strong></div>
+    </section>
+
+    <section class="manifesto section-grid">
+      <div class="section-label">01 / 初衷</div>
+      <div class="manifesto-copy">
+        <p class="kicker">FILES ARE THE SOURCE</p>
+        <h2>你的知识，<br>首先应该属于你。</h2>
+        <p>Y 不发明新的文档格式，也不要求把内容搬进另一个封闭空间。文件夹仍是文件夹，Markdown 仍是 Markdown；应用负责把它们读得更舒服、连得更清楚。</p>
+      </div>
+      <aside class="principle-card">
+        <span>LOCAL FIRST</span>
+        <strong>打开即读，<br>关闭仍是文件。</strong>
+        <p>没有账号体系，没有云端同步前提。</p>
+      </aside>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-heading section-grid">
+        <div class="section-label">02 / 使用方式</div>
+        <div>
+          <p class="kicker">FOLDER → DOCUMENT → NETWORK</p>
+          <h2>从一个文件夹，<br>走进一张知识网络。</h2>
+        </div>
+      </div>
+
+      <div class="experience-grid">
+        <article class="experience-card file-card">
+          <span class="card-number">01</span>
+          <div class="file-tree" aria-hidden="true">
+            <div class="folder-row"><b>▾</b><strong>我的知识库</strong></div>
+            <div class="file-row active">README.md</div>
+            <div class="file-row">产品笔记.md</div>
+            <div class="folder-row nested"><b>▾</b><strong>研究</strong></div>
+            <div class="file-row deep">本地优先.md</div>
+          </div>
+          <div class="card-copy"><span>选择目录</span><h3>文件结构原样保留</h3><p>扫描多级 Markdown 工作区，构建文件树与稳定文档标识。</p></div>
+        </article>
+
+        <article class="experience-card reading-card">
+          <span class="card-number">02</span>
+          <div class="reading-sample" aria-hidden="true">
+            <small>Y / README.md</small>
+            <h4>本地优先的阅读体验</h4>
+            <p>一份安静、清晰，可以长期保存的 Markdown 文档。</p>
+            <pre><code>graph LR
+  文件 --> 链接 --> 图谱</code></pre>
+          </div>
+          <div class="card-copy"><span>沉浸阅读</span><h3>复杂 Markdown 也能读</h3><p>支持 GFM、代码高亮、KaTeX 公式、Mermaid 图表与文档目录。</p></div>
+        </article>
+
+        <article class="experience-card graph-card">
+          <span class="card-number">03</span>
+          <svg class="graph" viewBox="0 0 420 260" role="img" aria-label="文档关系图示意">
+            <g class="edges"><path d="M210 130 90 70M210 130 330 58M210 130 350 188M210 130 92 204M90 70 92 204M330 58 350 188"/></g>
+            <g class="nodes"><circle cx="210" cy="130" r="30"/><circle cx="90" cy="70" r="18"/><circle cx="330" cy="58" r="18"/><circle cx="350" cy="188" r="18"/><circle cx="92" cy="204" r="18"/></g>
+            <text x="210" y="135">Y</text>
+          </svg>
+          <div class="card-copy"><span>重新连接</span><h3>看见文档之间的关系</h3><p>Wiki 链接、反向链接与局部图谱，帮助重新发现散落的想法。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="capabilities">
+      <div class="section-grid capabilities-heading">
+        <div class="section-label">03 / 核心能力</div>
+        <h2>为阅读与连接，<br>克制地增加能力。</h2>
+      </div>
+      <div class="capability-list">
+        <article><span>01</span><h3>丰富渲染</h3><p>GFM · 代码高亮 · KaTeX · Mermaid</p></article>
+        <article><span>02</span><h3>知识连接</h3><p>Wiki Links · Backlinks · Knowledge Graph</p></article>
+        <article><span>03</span><h3>安全扩展</h3><p>声明式主题与插件，不运行第三方脚本或远程资源</p></article>
+      </div>
+    </section>
+
+    <section class="architecture" id="architecture">
+      <div class="architecture-heading section-grid">
+        <div class="section-label">04 / 实现</div>
+        <div>
+          <p class="kicker">SMALL SHELL, SOLID CORE</p>
+          <h2>轻量外壳，<br>本地内核。</h2>
+        </div>
+      </div>
+      <dl>
+        <div><dt>Desktop</dt><dd>Tauri 2 · Rust</dd><span>文件访问与桌面运行时</span></div>
+        <div><dt>Index</dt><dd>SQLite</dd><span>稳定文档标识与本地索引</span></div>
+        <div><dt>Interface</dt><dd>React 18 · TypeScript</dd><span>三栏阅读与关系图谱</span></div>
+        <div><dt>Rendering</dt><dd>Remark · KaTeX · Mermaid</dd><span>Markdown 内容渲染</span></div>
+      </dl>
+    </section>
+
+    <section class="boundary section-grid">
+      <div class="section-label">05 / 当前边界</div>
+      <div>
+        <p class="kicker">VERSION 0.1.0</p>
+        <h2>先把本地阅读，<br>认真做好。</h2>
+      </div>
+      <div class="boundary-list">
+        <div><span>当前平台</span><p>本页提供 Windows x64 便携程序；尚未提供 macOS、Linux 或移动端安装包。</p></div>
+        <div><span>系统要求</span><p>需要 Windows 10/11 与 Microsoft Edge WebView2 Runtime。</p></div>
+        <div><span>安全提示</span><p>当前构建未进行代码签名，Windows SmartScreen 可能显示未知发布者提醒。</p></div>
+      </div>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="download-copy">
+        <p class="kicker">DOWNLOAD / WINDOWS x64</p>
+        <h2>下载 Y，<br>打开你的文件夹。</h2>
+        <p>这是 0.1.0 Windows 便携版程序，无需安装。下载后运行 Y，选择一个包含 Markdown 文件的目录即可开始。</p>
+      </div>
+      <div class="download-card">
+        <img src="assets/y-app-icon.png" width="1280" height="1280" alt="">
+        <div class="file-meta">
+          <span>Y Markdown v0.1.0</span>
+          <strong>Windows x64 便携版</strong>
+          <p>12.6 MB · EXE · 未签名</p>
+        </div>
+        <a href="../../downloads/Y-Markdown-v0.1.0-windows-x64.exe" download>下载 Y <span>↓</span></a>
+      </div>
+      <div class="hash-row">
+        <span>SHA-256</span>
+        <code>BD20580359322E345B960226808CFBDB241ED7BC681B2E81BC5B743AF171A994</code>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="../../index.html"><span class="brand-mark">FZ</span><span>fangzhou.chat</span></a>
+    <p>Y Markdown · 徐顺舟</p>
+    <a href="../../index.html#projects">← 返回全部作品</a>
+  </footer>
+</body>
+</html>

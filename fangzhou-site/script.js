@@ -1,6 +1,6 @@
 const projects = [
   { name: 'RiskLens', symbol: 'RL', type: 'AI PRODUCT', category: 'ai', description: '让金融法律 AI 的结论回到可核验原文。', tags: ['法律 AI', 'RAG', '多 Agent'], color: '#0c5748', text: '#fff', image: 'projects/risklens/assets/dashboard.png', url: 'projects/risklens/index.html' },
-  { name: 'Y Markdown', symbol: 'Y', type: 'DESKTOP TOOL', category: 'tool', description: '轻巧、清晰的本地 Markdown 阅读体验。', tags: ['工具', '桌面应用'], color: '#19191c', text: '#fff', url: '' },
+  { name: 'Y Markdown', symbol: 'Y', type: 'DESKTOP TOOL', category: 'tool', description: '本地优先的 Markdown 阅读与知识连接工具。', tags: ['Markdown', '本地优先', '知识图谱'], color: '#18172a', text: '#fff', image: 'projects/y-markdown/assets/y-app.png', url: 'projects/y-markdown/index.html' },
   { name: '创意实验室', symbol: '∞', type: 'EXPERIMENT', category: 'lab', description: '关于 AI、视觉与交互的一组小型实验。', tags: ['实验', '创意'], color: '#ff927f', url: '' },
   { name: '个人导航站', symbol: 'FZ', type: 'WEB SPACE', category: 'web', description: '收纳项目、工具与长期想法的个人数字空间。', tags: ['网站', '作品集'], color: '#d9ff68', url: 'https://fangzhou.chat/' },
   { name: '自动化工作台', symbol: '⚙', type: 'PRODUCTIVITY', category: 'tool', description: '把重复工作整理成清楚、可靠的自动化流程。', tags: ['工具', '自动化'], color: '#9fdcff', url: '' },
