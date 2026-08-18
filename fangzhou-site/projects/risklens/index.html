@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="金睛 RiskLens：把金融法律 AI 的结论、引用与知识库原文放在同一条可核对的工作流里。">
+  <meta name="theme-color" content="#f2f1eb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="金睛 RiskLens｜徐顺舟">
+  <meta property="og:description" content="让 AI 风险分析，回到可核对的原文。">
+  <title>金睛 RiskLens｜徐顺舟</title>
+  <link rel="stylesheet" href="project.css?v=1.1.0">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../../index.html" aria-label="返回方舟首页"><span class="brand-mark">FZ</span><span>徐顺舟 / FANGZHOU</span></a>
+    <nav aria-label="项目页导航">
+      <a href="#workflow">工作流程</a>
+      <a href="#boundary">能力边界</a>
+      <a class="header-download" href="#download">获取源码 ↓</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">个人项目 · 金融法律 AI · v0.2.0</p>
+        <h1>让 AI 风险分析，<br><em>回到可核对的原文。</em></h1>
+        <p class="lead">金睛 RiskLens 把案件焦点识别、法律分析与引用核验拆成清晰步骤，让律师在同一个界面里看到结论、置信度和对应法条。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="../../downloads/RiskLens-v0.2.0-source.zip" download>下载 v0.2.0 源码 ZIP <span>↓</span></a>
+          <a class="button button-secondary" href="#workflow">查看工作流程 <span>↘</span></a>
+        </div>
+        <p class="hero-note">源码与服务器部署包 · 389 KB · 包内含 README 与 DEPLOY.md</p>
+      </div>
+      <figure class="product-frame hero-frame">
+        <div class="frame-bar"><i></i><i></i><i></i><span>RiskLens / 工作台</span></div>
+        <img src="assets/dashboard.png" width="1280" height="720" alt="金睛 RiskLens 工作台，展示知识库、向量索引、案件数量与新建分析入口">
+      </figure>
+    </section>
+
+    <section class="signal-strip" aria-label="项目核心信息">
+      <div><span>01</span><strong>结论与原文同屏</strong></div>
+      <div><span>02</span><strong>三阶段 Agent 校验</strong></div>
+      <div><span>03</span><strong>可部署源码交付</strong></div>
+    </section>
+
+    <section class="problem section-grid">
+      <div class="section-label">01 / 问题</div>
+      <div class="problem-copy">
+        <p class="kicker">WHY IT EXISTS</p>
+        <h2>回答得像真的，<br>不等于真的。</h2>
+        <p>金融法律场景里，顺畅的文字不是终点。真正影响判断的是：引用是否存在、是否适用、能否迅速回到原文。RiskLens 不是再做一个聊天框，而是把“生成答案”改造成一条可人工复核的工作流。</p>
+      </div>
+      <aside class="quote-card">
+        <span>设计原则</span>
+        <blockquote>先展示证据，<br>再讨论智能。</blockquote>
+        <p>每条关键分析都应保留引用位置与来源状态。</p>
+      </aside>
+    </section>
+
+    <section class="workflow" id="workflow">
+      <div class="workflow-heading section-grid">
+        <div class="section-label">02 / 工作流</div>
+        <div>
+          <p class="kicker">FROM CASE TO EVIDENCE</p>
+          <h2>三步完成一次<br>可核验的分析。</h2>
+        </div>
+      </div>
+
+      <article class="workflow-step section-grid">
+        <div class="step-index">01</div>
+        <div class="step-copy">
+          <span>输入</span>
+          <h3>把案情变成结构化问题</h3>
+          <p>录入金额、日期、履约情况与争议点，选择检索范围。系统先提炼案件焦点，再进入知识库检索。</p>
+        </div>
+        <figure class="product-frame">
+          <img src="assets/analysis-input.png" loading="lazy" width="1280" height="720" alt="RiskLens 案情输入界面，左侧为脱敏贷款案例，中间为 AI 分析区，右侧为引用法条区">
+        </figure>
+      </article>
+
+      <article class="workflow-step section-grid reverse">
+        <div class="step-index">02—03</div>
+        <div class="step-copy">
+          <span>分析 / 核验</span>
+          <h3>报告与法条原文同时出现</h3>
+          <p>A1 识别焦点，A2 生成分析，A3 检查引用真实性。置信度、通过率、覆盖率和原文片段在同一屏里呈现，便于律师逐条复核。</p>
+          <ul>
+            <li>3 条引用通过校验</li>
+            <li>引用原文与来源状态可见</li>
+            <li>低可信结论不伪装成确定答案</li>
+          </ul>
+        </div>
+        <figure class="product-frame result-frame">
+          <img src="assets/analysis-result.png" loading="lazy" width="1280" height="720" alt="RiskLens 分析结果界面，展示案件分析报告、置信度和三条已核验法律原文">
+        </figure>
+      </article>
+    </section>
+
+    <section class="capabilities">
+      <div class="section-grid capabilities-heading">
+        <div class="section-label">03 / 核心能力</div>
+        <h2>只保留真正影响<br>使用判断的三件事。</h2>
+      </div>
+      <div class="capability-grid">
+        <article><span>01</span><h3>焦点拆解</h3><p>从长案情里提取争议焦点，避免分析偏离用户真正的问题。</p></article>
+        <article><span>02</span><h3>检索隔离</h3><p>法规与案例分别检索，保留文档来源、条文位置与匹配片段。</p></article>
+        <article><span>03</span><h3>引用校验</h3><p>在输出后再验证引用，给出通过率与可回看的知识库原文。</p></article>
+      </div>
+    </section>
+
+    <section class="boundary section-grid" id="boundary">
+      <div class="section-label">04 / 边界</div>
+      <div>
+        <p class="kicker">HONEST BY DESIGN</p>
+        <h2>它辅助判断，<br>不替代判断。</h2>
+      </div>
+      <div class="boundary-list">
+        <div><span>可以做</span><p>整理案情、检索知识库、生成结构化分析、显示引用原文与核验状态。</p></div>
+        <div><span>不会承诺</span><p>不保证结论天然正确，不代替律师出具正式法律意见，也不把缺失证据补写成事实。</p></div>
+        <div><span>需要部署方准备</span><p>Python 3.10+、MiniMax API Key、向量数据库与首次 Embedding 模型下载。</p></div>
+      </div>
+    </section>
+
+    <section class="implementation">
+      <div class="section-grid">
+        <div class="section-label">05 / 实现</div>
+        <div>
+          <p class="kicker">TECHNICAL NOTES</p>
+          <h2>从检索到部署，<br>交付完整源码。</h2>
+        </div>
+      </div>
+      <dl>
+        <div><dt>API</dt><dd>Python · FastAPI · Pydantic</dd></div>
+        <div><dt>RAG</dt><dd>Qdrant · BGE Embedding</dd></div>
+        <div><dt>AI</dt><dd>MiniMax API · Multi-Agent</dd></div>
+        <div><dt>Web</dt><dd>HTML · CSS · JavaScript</dd></div>
+        <div><dt>Deploy</dt><dd>Nginx · Docker Compose · Linux</dd></div>
+      </dl>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="download-copy">
+        <p class="kicker">DOWNLOAD / SOURCE PACKAGE</p>
+        <h2>把它带走，<br>部署到你的服务器。</h2>
+        <p>这是开发者源码包，不是可双击安装的 Windows 软件。压缩包包含前后端代码、依赖说明与部署文档。</p>
+      </div>
+      <div class="download-card">
+        <div class="file-icon">ZIP</div>
+        <div class="file-meta">
+          <span>RiskLens v0.2.0</span>
+          <strong>源码与部署包</strong>
+          <p>389 KB · 2026-08-14</p>
+        </div>
+        <a href="../../downloads/RiskLens-v0.2.0-source.zip" download>下载 ZIP <span>↓</span></a>
+      </div>
+      <div class="hash-row">
+        <span>SHA-256</span>
+        <code>9B135172C868BD96C58B0992FBE036A16DD3C9ABC0F27FC5A2440B3D0F3CEF75</code>
+      </div>
+      <p class="risk-note">风险提示：项目输出仅作为辅助参考，不代替律师、合规人员或其他专业人士的最终判断。</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="../../index.html"><span class="brand-mark">FZ</span><span>fangzhou.chat</span></a>
+    <p>徐顺舟 · 个人项目</p>
+    <a href="../../index.html#projects">← 返回全部作品</a>
+  </footer>
+</body>
+</html>
