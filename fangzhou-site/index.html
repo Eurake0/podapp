@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="方舟的个人数字空间，收藏项目、工具、实验与持续生长的想法。">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="方舟｜个人作品与数字实验">
+  <meta property="og:description" content="把想法，做成可以被看见的东西。">
+  <meta property="og:url" content="https://fangzhou.chat/">
+  <title>方舟｜个人作品与数字实验</title>
+  <link rel="stylesheet" href="styles.css?v=1.0.13">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="徐顺舟的方舟首页">
+      <span class="brand-mark">FZ</span>
+      <span class="brand-copy"><span class="brand-label">FANGZHOU / 方舟</span><span class="owner-signature">徐顺舟</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span class="sr-only">打开菜单</span></button>
+    <nav id="site-nav" aria-label="主导航">
+      <a href="#home">首页</a><a href="#projects">作品</a><a href="#about">关于</a><a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-orbit" aria-hidden="true">
+        <figure class="orbit-card" data-orbit-item data-tilt="-1.8"><img src="projects/risklens/assets/dashboard.png" alt=""><figcaption>RISK LENS / DASHBOARD</figcaption></figure>
+        <figure class="orbit-card" data-orbit-item data-tilt="1.2"><img src="projects/y-markdown/assets/y-app.png" alt=""><figcaption>Y / WORKSPACE</figcaption></figure>
+        <figure class="orbit-card" data-orbit-item data-tilt="-0.8"><img src="projects/risklens/assets/analysis-input.png" alt=""><figcaption>RISK LENS / INPUT</figcaption></figure>
+        <figure class="orbit-card is-icon" data-orbit-item data-tilt="1.7"><img src="projects/y-markdown/assets/y-app-icon.png" alt=""><figcaption>Y / DESKTOP</figcaption></figure>
+        <figure class="orbit-card" data-orbit-item data-tilt="-1.3"><img src="projects/risklens/assets/analysis-result.png" alt=""><figcaption>RISK LENS / REPORT</figcaption></figure>
+        <figure class="orbit-card is-detail" data-orbit-item data-tilt="0.9"><img src="projects/risklens/assets/analysis-result.png" alt=""><figcaption>RISK LENS / EVIDENCE</figcaption></figure>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> PERSONAL DIGITAL SPACE · 2026</p>
+        <h1><span class="hero-title-lead">把想法，做成</span><br><em class="typewriter-line"><span class="typewriter-motion" aria-hidden="true"><span class="typewriter-text" data-typewriter="可以被看见的东西">可以被看见的东西</span><span class="typewriter-caret"></span></span><span class="sr-only">可以被看见的东西</span></em></h1>
+        <p class="hero-intro">这里收藏我的项目、工具、实验，<br>以及持续生长的想法。</p>
+        <div class="hero-actions"><a class="button button-dark" href="#projects">查看作品 <span>↘</span></a><a class="button button-light" href="#about">关于我</a></div>
+      </div>
+      <div class="hero-note"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span></div>
+    </section>
+
+    <section class="projects section-shell" id="projects">
+      <div class="section-heading reveal"><div><p class="eyebrow"><span></span> SELECTED WORK</p><h2>精选作品</h2></div><p>每一个项目，都是一次<br>把问题变成答案的尝试。</p></div>
+      <div class="project-toolbar reveal" style="--reveal-delay:100ms" role="group" aria-label="作品分类"><button type="button" class="filter-button active" data-filter="all" aria-pressed="true">全部</button><button type="button" class="filter-button" data-filter="web" aria-pressed="false">网站</button><button type="button" class="filter-button" data-filter="tool" aria-pressed="false">工具</button><button type="button" class="filter-button" data-filter="ai" aria-pressed="false">AI</button><button type="button" class="filter-button" data-filter="lab" aria-pressed="false">实验</button></div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      <noscript><p class="no-script">请启用 JavaScript 查看作品列表。</p></noscript>
+    </section>
+
+    <section class="process section-shell" aria-labelledby="process-title">
+      <div class="section-heading reveal"><div><p class="eyebrow"><span></span> HOW I CREATE</p><h2 id="process-title">从问题到作品</h2></div><p>小步验证，清晰表达，<br>让每一次发布都有意义。</p></div>
+      <ol class="process-list">
+        <li class="reveal"><span class="process-number">01</span><div><h3>发现问题</h3><p>观察真实使用场景，找到值得被解决的那个问题。</p></div><span class="process-sign">⌁</span></li>
+        <li class="reveal"><span class="process-number">02</span><div><h3>制作方案</h3><p>快速做出可用版本，用设计与技术把复杂变得简单。</p></div><span class="process-sign">◇</span></li>
+        <li class="reveal"><span class="process-number">03</span><div><h3>发布迭代</h3><p>把作品交给真实世界，再从反馈里继续生长。</p></div><span class="process-sign">↗</span></li>
+      </ol>
+    </section>
+
+    <section class="about section-shell" id="about">
+      <div class="about-portrait reveal" aria-hidden="true"><span>FZ</span><i></i></div>
+      <div class="about-copy reveal"><p class="eyebrow"><span></span> ABOUT FANGZHOU</p><h2>保持好奇，<br>持续创造。</h2><p class="about-lead">你好，我是方舟。这里是我的个人数字空间，也是项目、工具与灵感的长期档案。</p><p>我关注 AI、独立开发、效率工具与视觉表达。比起追逐热闹，我更喜欢把一个真实问题做成清楚、可靠、值得反复使用的作品。</p><div class="interest-list"><span>AI / 人工智能</span><span>INDIE DEV / 独立开发</span><span>TOOLS / 效率工具</span><span>VISUAL / 视觉表达</span></div></div>
+    </section>
+
+    <section class="contact section-shell" id="contact">
+      <p class="eyebrow reveal"><span></span> LET'S CONNECT</p>
+      <h2 class="reveal" style="--reveal-delay:90ms">一起做点<br><em>有意思的事。</em></h2>
+      <div class="contact-foot reveal" style="--reveal-delay:180ms"><p>联系方式与更多项目链接即将补充。<br>先从这里，看看正在发生的创造。</p><a class="button button-light" href="#projects">回到作品 <span>↑</span></a></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">FZ</span><span>fangzhou.chat</span></a><p>持续创造，保持好奇。</p><p>© <span id="year"></span> FANGZHOU</p></footer>
+  <button class="back-to-top" type="button" aria-label="返回顶部">↑</button>
+  <script src="script.js?v=1.0.13"></script>
+</body>
+</html>
