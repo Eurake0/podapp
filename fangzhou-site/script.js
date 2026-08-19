@@ -110,7 +110,7 @@ function initHeroOrbit() {
 
   const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
   const mobileQuery = window.matchMedia('(max-width: 800px)');
-  const loopDuration = 15000;
+  const loopDuration = 23000;
   let phase = Math.PI / 2;
   let lastTime = 0;
   let currentSpeed = 1;
@@ -145,15 +145,13 @@ function initHeroOrbit() {
       const depth = (Math.sin(angle) + 1) / 2;
       const x = centerX + Math.cos(angle) * radiusX;
       const y = centerY + Math.sin(angle) * radiusY;
-      const scale = lerp(isMobile ? 0.68 : 0.58, isMobile ? 1.08 : 1.45, depth);
-      const opacity = lerp(isMobile ? 0.48 : 0.3, 1, depth);
-      const blur = lerp(isMobile ? 0.7 : 1.3, 0, depth);
+      const scale = lerp(isMobile ? 0.78 : 0.72, isMobile ? 1.04 : 1.22, depth);
+      const opacity = lerp(isMobile ? 0.62 : 0.52, isMobile ? 0.95 : 0.96, depth);
       const z = Math.round(lerp(10, 55, depth));
-      const tilt = Number(item.dataset.tilt || 0) + Math.cos(angle) * 0.7;
+      const tilt = Number(item.dataset.tilt || 0) + Math.cos(angle) * 0.35;
 
       item.style.transform = `translate3d(${x}px, ${y}px, ${Math.round(depth * 140)}px) translate(-50%, -50%) rotate(${tilt.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
       item.style.opacity = opacity.toFixed(3);
-      item.style.filter = blur > 0.08 ? `blur(${blur.toFixed(2)}px)` : 'none';
       item.style.zIndex = String(z);
     });
   }
